@@ -2,7 +2,7 @@
 | --- | --- | --- |  ---  |
 |PagedAttention| 2025-05-18 | [Blog: vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention](https://blog.vllm.ai/2023/06/20/vllm.html)<br>[Paper: Efficient Memory Management for Large Language Model Serving with PagedAttention](https://arxiv.org/pdf/2309.06180)| |
 |Disaggregated Prefilling | | [Doc: Disaggregated Prefilling](https://docs.vllm.ai/en/stable/features/disagg_prefill.html#disaggregated-prefilling-experimental) | |
-| Structured Decoding |   | [Doc: Speculative Decoding](https://docs.vllm.ai/en/stable/features/spec_decode.html)<br>[Blog: Structured Decoding in vLLM: a gentle introduction](https://blog.vllm.ai/2025/01/14/struct-decode-intro.html)<br>[Paper: Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) |  |
+| Speculative Decoding |   | [Doc: Speculative Decoding](https://docs.vllm.ai/en/stable/features/spec_decode.html)<br>[Blog: Structured Decoding in vLLM: a gentle introduction](https://blog.vllm.ai/2025/01/14/struct-decode-intro.html)<br>[Paper: Fast Inference from Transformers via Speculative Decoding](https://arxiv.org/abs/2211.17192) |  |
 | Prefix Caching    |      | [Doc: Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching.html) | |
 | LoRA Adapters    |       | [Doc: LoRA Adapters](https://docs.vllm.ai/en/stable/features/lora.html)<br>[Paper: LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) | |
 | Quantization      |      |       |                      |
